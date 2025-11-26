@@ -1,0 +1,25 @@
+body{
+    font-family: Montserrat, Arial, Helvetica, sans-serif;
+    background-color: antiquewhite;
+    color: black;
+    /* box-sizing: border-box; */
+    padding: 0 32px;
+}
+
+h1{
+    font-weight: bold;
+    color: rgb(7, 31, 21);
+    text-align: center;
+    background-color: rgb(249, 2, 76);
+    border: 32px;
+    padding: 12px;
+}
+
+.description{
+    margin-bottom: 24px;
+    border-left: 32px;
+}
+
+.goodbye{
+    margin-top: 48px;
+}

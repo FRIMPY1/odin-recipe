@@ -1,0 +1,29 @@
+body{
+    box-sizing: border-box;
+    background-color: antiquewhite;
+    color: rgb(0, 0, 0);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 32px;
+}
+
+h1,
+h2{
+    display: block;
+    background-color: rgb(191, 96, 193);
+    text-align: center;
+}
+
+img{
+    width: 320px;
+    height: auto;
+    margin: 16px auto;
+    display: block;
+}
+.description{
+    padding: 0 24px;
+}
+
+i{
+    color: rgb(94, 43, 117);
+    font-weight: 600;
+}

@@ -1,0 +1,29 @@
+body{
+    box-sizing: border-box;
+    background-color: antiquewhite;
+    color: rgb(0, 0, 0);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 32px;
+}
+
+h1,
+h2{
+    display: block;
+    background-color: rgba(193, 210, 13, 0.995);
+    text-align: center;
+}
+
+img{
+    width: 320px;
+    height: auto;
+    margin: 16px auto;
+    display: block;
+}
+.description{
+    padding: 0 24px;
+}
+
+i{
+    color: rgb(70, 77, 16);
+    font-weight: 600;
+}
